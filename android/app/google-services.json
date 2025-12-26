@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "865589691108",
+    "project_id": "military-edu-app",
+    "storage_bucket": "military-edu-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865589691108:android:10b15c51d246410c71e2f1",
+        "android_client_info": {
+          "package_name": "com.example.military_edu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-eTLYxKfPxTQjUbiVNjCqAhGIe24iWRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
